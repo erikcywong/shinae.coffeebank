@@ -1,0 +1,103 @@
+/* SHINAE design tokens — the only place raw colour values belong. */
+:root {
+  color-scheme: dark;
+
+  --font-sans: "Manrope Variable", "Manrope", "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-serif: "Newsreader Variable", "Newsreader", Georgia, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+
+  --ink-1000: #030811;
+  --ink-950: #050b14;
+  --ink-925: #06101d;
+  --ink-900: #07111f;
+  --ink-850: #091727;
+  --ink-800: #0c1c30;
+  --ink-750: #0f2239;
+  --ink-700: #122a46;
+  --ink-600: #1a3859;
+
+  --text: #f2f6fb;
+  --text-soft: #c9d5e4;
+  --text-muted: #93a7bf;
+  --text-faint: #70849c;
+  --text-dark: #112033;
+  --text-dark-soft: #415267;
+
+  --blue: #57a9ff;
+  --blue-bright: #8acaff;
+  --blue-soft: #b9dfff;
+  --blue-deep: #1683f5;
+  --blue-ink: #0d5db8;
+  --warm: #dcaa70;
+  --warm-bright: #f4cf9a;
+  --warm-deep: #8b5c2f;
+  --mint: #6ed9b2;
+  --amber: #f2c374;
+  --rose: #ff8d9a;
+
+  --paper: #f2eee6;
+  --paper-elevated: #fffdf8;
+  --paper-line: #d8d2c4;
+  --paper-text: #102034;
+  --paper-muted: #4f6074;
+  --paper-accent: #0b5bb5;
+  --paper-warm: #86531e;
+
+  --line-hair: rgba(164, 196, 231, 0.11);
+  --line-soft: rgba(164, 196, 231, 0.17);
+  --line-strong: rgba(164, 196, 231, 0.3);
+  --line-warm-soft: rgba(242, 195, 116, 0.17);
+  --line-warm: rgba(242, 195, 116, 0.28);
+  --line-blue-soft: rgba(87, 169, 255, 0.18);
+  --line-blue: rgba(87, 169, 255, 0.32);
+  --line-blue-bright: rgba(138, 202, 255, 0.46);
+  --line-mint-soft: rgba(110, 217, 178, 0.22);
+  --line-amber-bright: rgba(242, 195, 116, 0.47);
+
+  --surface-glass: rgba(10, 24, 41, 0.74);
+  --surface-raised: rgba(13, 31, 52, 0.9);
+  --surface-inset: rgba(4, 13, 25, 0.5);
+  --surface-hover: rgba(87, 169, 255, 0.07);
+  --surface-blue: rgba(70, 156, 255, 0.1);
+  --surface-blue-strong: rgba(70, 156, 255, 0.16);
+  --surface-warm: rgba(220, 170, 112, 0.09);
+  --surface-warm-strong: rgba(220, 170, 112, 0.16);
+  --surface-mint: rgba(110, 217, 178, 0.08);
+  --surface-warm-faint: rgba(220, 170, 112, 0.035);
+  --surface-white-faint: rgba(255, 255, 255, 0.025);
+  --surface-white-soft: rgba(255, 255, 255, 0.055);
+  --glow-blue: rgba(26, 123, 235, 0.24);
+  --glow-warm: rgba(218, 166, 102, 0.09);
+  --card-sheen: rgba(255, 255, 255, 0.055);
+  --paper-sheen: rgba(255, 255, 255, 0.6);
+
+  --shadow-card: 0 26px 70px rgba(0, 0, 0, 0.34), 0 2px 8px rgba(0, 0, 0, 0.18);
+  --shadow-float: 0 18px 46px rgba(0, 0, 0, 0.36);
+  --shadow-glow-blue: 0 0 0 1px rgba(87, 169, 255, 0.15), 0 22px 55px rgba(15, 111, 214, 0.18);
+  --shadow-paper: 0 24px 52px rgba(52, 46, 32, 0.1), 0 2px 6px rgba(52, 46, 32, 0.05);
+  --shadow-blue-sm: 0 10px 28px rgba(22, 131, 245, 0.22);
+  --shadow-blue-md: 0 14px 34px rgba(22, 131, 245, 0.32);
+  --shadow-nav-down: 0 28px 50px rgba(0, 0, 0, 0.32);
+  --shadow-dialog: 0 32px 100px rgba(0, 0, 0, 0.52);
+  --text-glow-blue: rgba(138, 202, 255, 0.4);
+  --backdrop: rgba(2, 6, 12, 0.8);
+  --focus-ring: 0 0 0 3px var(--ink-900), 0 0 0 5px var(--blue-bright);
+  --header-glass: rgba(5, 11, 20, 0.84);
+  --nav-backdrop: rgba(5, 11, 20, 0.97);
+
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 30px;
+  --radius-pill: 999px;
+
+  --container: 1200px;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --section-space: clamp(5.25rem, 9vw, 8.75rem);
+  --header-height: 72px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --speed-fast: 160ms;
+  --speed-mid: 280ms;
+}
